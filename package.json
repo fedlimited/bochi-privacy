@@ -2,6 +2,9 @@
   "name": "bochimobile54",
   "version": "1.0.0",
   "main": "index.js",
+  "config": {
+    "npm_config_legacy_peer_deps": "true"
+  },
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",
