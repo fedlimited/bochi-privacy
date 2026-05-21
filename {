@@ -1,0 +1,14 @@
+import React, { useState, useEffect } from 'react';
+import {
+  View,
+  Text,
+  StyleSheet,
+  ScrollView,
+  ActivityIndicator,
+  RefreshControl,
+  TouchableOpacity,
+  Linking,
+} from 'react-native';
+import { stakeholderApi } from '../services/stakeholderApi';
+
+const StakeholderProject = ({ route, navigation }
