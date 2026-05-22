@@ -2,12 +2,30 @@
 
 # dependencies
 node_modules/
+.pnp/
+.pnp.js
+.yarn/install-state.gz
 
-# Expo
+# Expo / React Native
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+.expo-shared/
+.expo-plugins/
+.expo-native-modules-cache/
+
+# Native generated folders
+/ios
+/android
+/Pods/
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+*.dSYM
 
 # Native
 .kotlin/
@@ -17,25 +35,69 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+*.xcconfig
+*.xcodeproj/
+*.xcworkspace/
 
-# Metro
+# Metro bundler
 .metro-health-check*
+metro.config.js.local
+metro.config.js.*
 
-# debug
+# Debug logs
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env*.local
 
 # macOS
 .DS_Store
-*.pem
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
 
-# local env files
-.env*.local
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.tern-port
 
-# typescript
+# TypeScript
 *.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.bak
+
+# Testing
+coverage/
+.nyc_output/
+
+# Patch files
+*.patch
+
+# Lock files (optional - some teams commit these)
+# package-lock.json
+# yarn.lock
+
+# Misc
+*.pem
+*.cert
+*.profraw
